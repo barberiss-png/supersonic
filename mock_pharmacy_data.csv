@@ -1,0 +1,65 @@
+patient_id,name,dob,phone,address,prescription_id,medication_name,strength,quantity,refills_remaining,status,pickup_status,prescription_date,expiry_date,price,copay,pharmacy_location,prescriber
+P001,John Smith,1985-03-15,555-0123,123 Main St Apt 4B,PRES001,Lisinopril,10mg,30,2,active,ready_for_pickup,2024-12-01,2025-12-01,45.99,15.00,Main Pharmacy,Dr. Johnson
+P001,John Smith,1985-03-15,555-0123,123 Main St Apt 4B,PRES002,Metformin,500mg,60,1,active,ready_for_pickup,2024-12-05,2025-12-05,32.50,10.00,Main Pharmacy,Dr. Johnson
+P001,John Smith,1985-03-15,555-0123,123 Main St Apt 4B,PRES003,Aspirin,81mg,90,0,active,ready_for_pickup,2024-12-10,2025-12-10,12.99,5.00,Main Pharmacy,Dr. Johnson
+P001,John Smith,1985-03-15,555-0123,123 Main St Apt 4B,PRES004,Omeprazole,20mg,30,1,expired,expired,2024-06-01,2024-12-01,28.75,12.00,Main Pharmacy,Dr. Johnson
+P002,Sarah Johnson,1992-07-22,555-0456,456 Oak Ave,PRES005,Adderall XR,20mg,30,0,active,ready_for_pickup,2024-12-03,2025-12-03,89.99,25.00,Main Pharmacy,Dr. Williams
+P002,Sarah Johnson,1992-07-22,555-0456,456 Oak Ave,PRES006,Birth Control,Generic,90,2,active,ready_for_pickup,2024-12-08,2025-12-08,67.50,20.00,Main Pharmacy,Dr. Williams
+P002,Sarah Johnson,1992-07-22,555-0456,456 Oak Ave,PRES007,Vitamin D3,2000IU,60,1,active,ready_for_pickup,2024-12-12,2025-12-12,18.99,8.00,Main Pharmacy,Dr. Williams
+P002,Sarah Johnson,1992-07-22,555-0456,456 Oak Ave,PRES008,Prozac,20mg,30,1,active,ready_for_pickup,2024-12-15,2025-12-15,42.25,15.00,Main Pharmacy,Dr. Williams
+P003,Michael Chen,1978-11-08,555-0789,789 Pine St,PRES009,Atorvastatin,20mg,30,2,active,ready_for_pickup,2024-12-02,2025-12-02,38.99,12.00,Main Pharmacy,Dr. Brown
+P003,Michael Chen,1978-11-08,555-0789,789 Pine St,PRES010,Losartan,50mg,30,1,active,ready_for_pickup,2024-12-06,2025-12-06,41.50,15.00,Main Pharmacy,Dr. Brown
+P003,Michael Chen,1978-11-08,555-0789,789 Pine St,PRES011,Metoprolol,25mg,30,0,active,ready_for_pickup,2024-12-11,2025-12-11,35.75,12.00,Main Pharmacy,Dr. Brown
+P003,Michael Chen,1978-11-08,555-0789,789 Pine St,PRES012,Insulin Glargine,100units/mL,30,1,active,ready_for_pickup,2024-12-14,2025-12-14,156.99,50.00,Main Pharmacy,Dr. Brown
+P004,Emily Davis,1989-04-30,555-0321,321 Elm St,PRES013,Concerta,36mg,30,0,active,ready_for_pickup,2024-12-04,2025-12-04,95.99,30.00,Main Pharmacy,Dr. Garcia
+P004,Emily Davis,1989-04-30,555-0321,321 Elm St,PRES014,Zoloft,50mg,30,1,active,ready_for_pickup,2024-12-07,2025-12-07,44.25,15.00,Main Pharmacy,Dr. Garcia
+P004,Emily Davis,1989-04-30,555-0321,321 Elm St,PRES015,Albuterol Inhaler,90mcg,1,0,active,ready_for_pickup,2024-12-09,2025-12-09,67.99,25.00,Main Pharmacy,Dr. Garcia
+P004,Emily Davis,1989-04-30,555-0321,321 Elm St,PRES016,Flonase,50mcg,120,1,active,ready_for_pickup,2024-12-13,2025-12-13,23.50,10.00,Main Pharmacy,Dr. Garcia
+P005,Robert Wilson,1965-09-14,555-0654,654 Maple Dr,PRES017,Warfarin,5mg,30,1,active,ready_for_pickup,2024-12-01,2025-12-01,15.99,5.00,Main Pharmacy,Dr. Martinez
+P005,Robert Wilson,1965-09-14,555-0654,654 Maple Dr,PRES018,Furosemide,40mg,30,2,active,ready_for_pickup,2024-12-05,2025-12-05,18.50,8.00,Main Pharmacy,Dr. Martinez
+P005,Robert Wilson,1965-09-14,555-0654,654 Maple Dr,PRES019,Carvedilol,25mg,30,1,active,ready_for_pickup,2024-12-08,2025-12-08,29.75,12.00,Main Pharmacy,Dr. Martinez
+P005,Robert Wilson,1965-09-14,555-0654,654 Maple Dr,PRES020,Plavix,75mg,30,0,active,ready_for_pickup,2024-12-12,2025-12-12,89.99,30.00,Main Pharmacy,Dr. Martinez
+P006,Lisa Anderson,1995-12-03,555-0987,987 Cedar Ln,PRES021,Adderall IR,15mg,30,1,active,ready_for_pickup,2024-12-03,2025-12-03,78.99,25.00,Main Pharmacy,Dr. Thompson
+P006,Lisa Anderson,1995-12-03,555-0987,987 Cedar Ln,PRES022,Birth Control,Name Brand,90,2,active,ready_for_pickup,2024-12-06,2025-12-06,89.50,25.00,Main Pharmacy,Dr. Thompson
+P006,Lisa Anderson,1995-12-03,555-0987,987 Cedar Ln,PRES023,Wellbutrin,150mg,30,1,active,ready_for_pickup,2024-12-10,2025-12-10,52.25,20.00,Main Pharmacy,Dr. Thompson
+P006,Lisa Anderson,1995-12-03,555-0987,987 Cedar Ln,PRES024,Claritin,10mg,30,0,active,ready_for_pickup,2024-12-14,2025-12-14,28.99,12.00,Main Pharmacy,Dr. Thompson
+P007,David Thompson,1982-06-18,555-0124,124 River Rd,PRES025,Simvastatin,40mg,30,2,active,ready_for_pickup,2024-12-02,2025-12-02,42.99,15.00,Main Pharmacy,Dr. Lee
+P007,David Thompson,1982-06-18,555-0124,124 River Rd,PRES026,Amlodipine,10mg,30,1,active,ready_for_pickup,2024-12-05,2025-12-05,38.50,12.00,Main Pharmacy,Dr. Lee
+P007,David Thompson,1982-06-18,555-0124,124 River Rd,PRES027,Metformin,1000mg,60,0,active,ready_for_pickup,2024-12-09,2025-12-09,35.75,12.00,Main Pharmacy,Dr. Lee
+P007,David Thompson,1982-06-18,555-0124,124 River Rd,PRES028,Glipizide,5mg,30,1,active,ready_for_pickup,2024-12-13,2025-12-13,31.99,10.00,Main Pharmacy,Dr. Lee
+P008,Jennifer Lee,1987-01-25,555-0457,457 Sunset Blvd,PRES029,Adderall XR,30mg,30,0,active,ready_for_pickup,2024-12-04,2025-12-04,99.99,30.00,Main Pharmacy,Dr. Rodriguez
+P008,Jennifer Lee,1987-01-25,555-0457,457 Sunset Blvd,PRES030,Lexapro,20mg,30,1,active,ready_for_pickup,2024-12-07,2025-12-07,48.25,20.00,Main Pharmacy,Dr. Rodriguez
+P008,Jennifer Lee,1987-01-25,555-0457,457 Sunset Blvd,PRES031,Birth Control,Generic,90,2,active,ready_for_pickup,2024-12-11,2025-12-11,67.50,20.00,Main Pharmacy,Dr. Rodriguez
+P008,Jennifer Lee,1987-01-25,555-0457,457 Sunset Blvd,PRES032,Singulair,10mg,30,1,active,ready_for_pickup,2024-12-15,2025-12-15,89.99,30.00,Main Pharmacy,Dr. Rodriguez
+P009,Christopher Brown,1973-08-12,555-0790,790 Lake View,PRES033,Lisinopril,20mg,30,2,active,ready_for_pickup,2024-12-01,2025-12-01,45.99,15.00,Main Pharmacy,Dr. White
+P009,Christopher Brown,1973-08-12,555-0790,790 Lake View,PRES034,Metformin,850mg,60,1,active,ready_for_pickup,2024-12-05,2025-12-05,32.50,10.00,Main Pharmacy,Dr. White
+P009,Christopher Brown,1973-08-12,555-0790,790 Lake View,PRES035,Glimepiride,2mg,30,0,active,ready_for_pickup,2024-12-08,2025-12-08,28.75,12.00,Main Pharmacy,Dr. White
+P009,Christopher Brown,1973-08-12,555-0790,790 Lake View,PRES036,Januvia,100mg,30,1,active,ready_for_pickup,2024-12-12,2025-12-12,156.99,50.00,Main Pharmacy,Dr. White
+P010,Amanda Garcia,1990-03-28,555-0322,322 Forest Ave,PRES037,Concerta,54mg,30,0,active,ready_for_pickup,2024-12-03,2025-12-03,105.99,35.00,Main Pharmacy,Dr. Harris
+P010,Amanda Garcia,1990-03-28,555-0322,322 Forest Ave,PRES038,Zoloft,100mg,30,1,active,ready_for_pickup,2024-12-06,2025-12-06,44.25,15.00,Main Pharmacy,Dr. Harris
+P010,Amanda Garcia,1990-03-28,555-0322,322 Forest Ave,PRES039,Proventil Inhaler,90mcg,1,0,active,ready_for_pickup,2024-12-10,2025-12-10,67.99,25.00,Main Pharmacy,Dr. Harris
+P010,Amanda Garcia,1990-03-28,555-0322,322 Forest Ave,PRES040,Nasonex,50mcg,120,1,active,ready_for_pickup,2024-12-14,2025-12-14,23.50,10.00,Main Pharmacy,Dr. Harris
+P011,James Martinez,1968-12-07,555-0655,655 Hill St,PRES041,Warfarin,3mg,30,1,active,ready_for_pickup,2024-12-01,2025-12-01,15.99,5.00,Main Pharmacy,Dr. Clark
+P011,James Martinez,1968-12-07,555-0655,655 Hill St,PRES042,Furosemide,20mg,30,2,active,ready_for_pickup,2024-12-05,2025-12-05,18.50,8.00,Main Pharmacy,Dr. Clark
+P011,James Martinez,1968-12-07,555-0655,655 Hill St,PRES043,Carvedilol,12.5mg,30,1,active,ready_for_pickup,2024-12-09,2025-12-09,29.75,12.00,Main Pharmacy,Dr. Clark
+P011,James Martinez,1968-12-07,555-0655,655 Hill St,PRES044,Plavix,75mg,30,0,active,ready_for_pickup,2024-12-13,2025-12-13,89.99,30.00,Main Pharmacy,Dr. Clark
+P012,Michelle Taylor,1993-05-19,555-0988,988 Valley Rd,PRES045,Adderall IR,20mg,30,1,active,ready_for_pickup,2024-12-04,2025-12-04,78.99,25.00,Main Pharmacy,Dr. Lewis
+P012,Michelle Taylor,1993-05-19,555-0988,988 Valley Rd,PRES046,Birth Control,Name Brand,90,2,active,ready_for_pickup,2024-12-07,2025-12-07,89.50,25.00,Main Pharmacy,Dr. Lewis
+P012,Michelle Taylor,1993-05-19,555-0988,988 Valley Rd,PRES047,Wellbutrin,300mg,30,1,active,ready_for_pickup,2024-12-11,2025-12-11,52.25,20.00,Main Pharmacy,Dr. Lewis
+P012,Michelle Taylor,1993-05-19,555-0988,988 Valley Rd,PRES048,Allegra,180mg,30,0,active,ready_for_pickup,2024-12-15,2025-12-15,28.99,12.00,Main Pharmacy,Dr. Lewis
+P013,Daniel Clark,1980-10-31,555-0125,125 Ocean Dr,PRES049,Simvastatin,20mg,30,2,active,ready_for_pickup,2024-12-02,2025-12-02,42.99,15.00,Main Pharmacy,Dr. Young
+P013,Daniel Clark,1980-10-31,555-0125,125 Ocean Dr,PRES050,Amlodipine,5mg,30,1,active,ready_for_pickup,2024-12-06,2025-12-06,38.50,12.00,Main Pharmacy,Dr. Young
+P013,Daniel Clark,1980-10-31,555-0125,125 Ocean Dr,PRES051,Metformin,500mg,60,0,active,ready_for_pickup,2024-12-09,2025-12-09,35.75,12.00,Main Pharmacy,Dr. Young
+P013,Daniel Clark,1980-10-31,555-0125,125 Ocean Dr,PRES052,Glipizide,10mg,30,1,active,ready_for_pickup,2024-12-13,2025-12-13,31.99,10.00,Main Pharmacy,Dr. Young
+P014,Stephanie White,1988-02-14,555-0458,458 Mountain View,PRES053,Adderall XR,25mg,30,0,active,ready_for_pickup,2024-12-04,2025-12-04,99.99,30.00,Main Pharmacy,Dr. King
+P014,Stephanie White,1988-02-14,555-0458,458 Mountain View,PRES054,Lexapro,10mg,30,1,active,ready_for_pickup,2024-12-07,2025-12-07,48.25,20.00,Main Pharmacy,Dr. King
+P014,Stephanie White,1988-02-14,555-0458,458 Mountain View,PRES055,Birth Control,Generic,90,2,active,ready_for_pickup,2024-12-11,2025-12-11,67.50,20.00,Main Pharmacy,Dr. King
+P014,Stephanie White,1988-02-14,555-0458,458 Mountain View,PRES056,Singulair,5mg,30,1,active,ready_for_pickup,2024-12-15,2025-12-15,89.99,30.00,Main Pharmacy,Dr. King
+P015,Kevin Rodriguez,1975-07-06,555-0791,791 Desert Way,PRES057,Lisinopril,15mg,30,2,active,ready_for_pickup,2024-12-01,2025-12-01,45.99,15.00,Main Pharmacy,Dr. Scott
+P015,Kevin Rodriguez,1975-07-06,555-0791,791 Desert Way,PRES058,Metformin,750mg,60,1,active,ready_for_pickup,2024-12-05,2025-12-05,32.50,10.00,Main Pharmacy,Dr. Scott
+P015,Kevin Rodriguez,1975-07-06,555-0791,791 Desert Way,PRES059,Glimepiride,1mg,30,0,active,ready_for_pickup,2024-12-08,2025-12-08,28.75,12.00,Main Pharmacy,Dr. Scott
+P015,Kevin Rodriguez,1975-07-06,555-0791,791 Desert Way,PRES060,Januvia,50mg,30,1,active,ready_for_pickup,2024-12-12,2025-12-12,156.99,50.00,Main Pharmacy,Dr. Scott
+
+
+
+

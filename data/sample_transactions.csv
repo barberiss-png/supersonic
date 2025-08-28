@@ -1,0 +1,16 @@
+transaction_id,patient_id,pickup_status,created_at,wait_minutes
+tx_001,p_001,picked up,2024-06-01 09:15:00,8
+tx_002,p_002,queued,2024-06-01 09:17:00,12
+tx_003,p_003,completed,2024-06-01 09:20:00,6
+tx_004,p_002,picked up,2024-06-02 10:05:00,9
+tx_005,p_004,cancelled,2024-06-02 10:30:00,0
+tx_006,p_005,picked_up,2024-06-03 11:00:00,7
+tx_007,p_006,queued,2024-06-03 11:10:00,11
+tx_008,p_007,completed,2024-06-04 12:45:00,5
+tx_009,p_008,picked up,2024-06-05 14:00:00,10
+tx_010,p_009,queued,2024-06-06 15:30:00,13
+
+
+
+
+

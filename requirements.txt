@@ -1,0 +1,11 @@
+streamlit==1.37.1
+pandas>=2.0.0
+numpy>=1.26.0
+plotly>=5.0.0
+openai>=1.40.0
+python-dotenv>=1.0.1
+SpeechRecognition>=3.10.0
+gTTS>=2.3.2
+PyAudio>=0.2.11
+pyusb>=1.2.1
+
